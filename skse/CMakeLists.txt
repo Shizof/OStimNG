@@ -7,7 +7,7 @@ message("Using toolchain file ${CMAKE_TOOLCHAIN_FILE}.")
 ########################################################################################################################
 project(
         OStim
-        VERSION 7.5.1.0
+        VERSION 7.5.2.0
         DESCRIPTION ""
         LANGUAGES CXX)
 
@@ -47,7 +47,8 @@ configure_file(
         @ONLY)
 
 set(headers
-        include/Header/Header.h)
+        include/Header/Header.h
+        include/PPA/AccuratePenetrationAPI.h)
 
 set(sources
     src/ActorProperties/ActorPropertyTable.cpp
@@ -85,6 +86,8 @@ set(sources
     src/Furniture/Furniture.cpp
     src/Furniture/FurnitureTable.cpp
     src/Furniture/FurnitureType.cpp
+    src/Frameworks/PPA.cpp
+    src/Frameworks/PPA.h
     src/Game/LocaleManager.cpp
 	src/Game/LocaleManager.h
 	src/Game/Locker.h
