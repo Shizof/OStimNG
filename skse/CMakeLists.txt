@@ -7,7 +7,7 @@ message("Using toolchain file ${CMAKE_TOOLCHAIN_FILE}.")
 ########################################################################################################################
 project(
         OStim
-        VERSION 7.5.2.0
+        VERSION 7.5.2.1
         DESCRIPTION ""
         LANGUAGES CXX)
 
@@ -48,7 +48,7 @@ configure_file(
 
 set(headers
         include/Header/Header.h
-        include/PPA/AccuratePenetrationAPI.h)
+)
 
 set(sources
     src/ActorProperties/ActorPropertyTable.cpp
@@ -86,8 +86,6 @@ set(sources
     src/Furniture/Furniture.cpp
     src/Furniture/FurnitureTable.cpp
     src/Furniture/FurnitureType.cpp
-    src/Frameworks/PPA.cpp
-    src/Frameworks/PPA.h
     src/Game/LocaleManager.cpp
 	src/Game/LocaleManager.h
 	src/Game/Locker.h
@@ -136,6 +134,9 @@ set(sources
 	src/Papyrus/Papyrus.cpp
 	src/Papyrus/Script.h
     src/PluginInterfaceImplementation/Furniture/FurnitureInterfaceImpl.cpp
+    src/PluginInterface/Graph/GenitalAlignment.h
+    src/PluginInterfaceImplementation/Graph/GenitalAlignmentAPI.cpp
+    src/PluginInterfaceImplementation/Graph/GenitalAlignmentAPI.h
     src/PluginInterfaceImplementation/Graph/GraphInterfaceImpl.cpp
     src/PluginInterfaceImplementation/Graph/GraphInterfaceImpl.h
     src/PluginInterface/Graph/ActionActor.h
@@ -206,9 +207,9 @@ set(sources
 	src/Sound/ActionSound/SoundType.cpp
 	src/Sound/SoundTable.cpp
     src/Sound/SoundUtil.cpp
+    src/Threading/Thread/Peak/Distance/DistancePeakhandler.cpp
     src/Threading/Thread/Peak/Distance/BoneDistance/MultiBoneDistancePeakHandler.cpp
     src/Threading/Thread/Peak/Distance/BoneDistance/SingleBoneDistancePeakHandler.cpp
-    src/Threading/Thread/Peak/Distance/DistancePeakHandler.cpp
     src/Threading/Thread/Peak/Loop/LoopPeakHandler.cpp
     src/Threading/Thread/Peak/PeakHandler.cpp
     src/Threading/Thread/NodeHandler.cpp
@@ -243,7 +244,7 @@ set(sources
     src/Util/VectorUtil.cpp
 	src/Core.cpp
 	src/Util.cpp
-	src/main.cpp
+	src/Main.cpp
         src/ModAPI/OstimNG-API-Main.cpp 
         src/ModAPI/OstimNG-API-Main.h
         src/ModAPI/OstimNG-API-Scene.h 
